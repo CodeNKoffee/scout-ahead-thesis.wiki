@@ -1,0 +1,1 @@
+[Project site](https://scout-ahead.hatemsoliman.dev) · [Source](https://github.com/CodeNKoffee/scout-ahead-thesis) · [Report a problem](https://github.com/CodeNKoffee/scout-ahead-thesis/issues/new?template=bug_report.md) · [Changelog](https://github.com/CodeNKoffee/scout-ahead-thesis/blob/main/CHANGELOG.md) · MIT code, CC BY 4.0 text · [Hatem Soliman](https://hatemsoliman.dev)
